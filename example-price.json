@@ -1,0 +1,16 @@
+{
+  "object": "price",
+  "currency": "usd",
+  "billing_scheme": "tiered",
+  "tiers_mode": "graduated",
+  "recurring": {
+    "interval": "month",
+    "interval_count": 1,
+    "usage_type": "metered"
+  },
+  "tiers": [
+    {"up_to": 10000, "unit_amount": 0, "flat_amount": 1900},
+    {"up_to": 100000, "unit_amount_decimal": "0.2", "flat_amount": 0},
+    {"up_to": null, "unit_amount_decimal": "0.1", "flat_amount": 0}
+  ]
+}
